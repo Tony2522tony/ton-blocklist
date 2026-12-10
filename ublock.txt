@@ -1,1 +1,349 @@
+! Title: 18+ Av
+! Description: web ads block
+! Homepage: https://github.com/Tony2522tony/ton-blocklist
+! Expires: 1 days
+! Version: 0.1
+!
 
+vjav.com##.nopop
+f1.01tube.vip##.nopop
+##a.sever + a.player_premium_bar
+##div.jw-reset + div.nopop
+##.coockie_text
+##div.coockie_text + span.button_link
+###mobile-middle-1
+##.avbar-col
+
+xhamster.com##.wmk-Rz--top
+txxx.me##div + div.oriigoxgxxx
+abjav.me##div.jw-icon + a.unlock-full-btn
+m.vivatube.club##div.convention + div.container
+booloo.com##.slot-box
+privatehomeclips.com##div.wrapper + div.yfyxkxxrwyykykffrr
+th.xhamster.com##.jfx-uqIe--top
+japflaps.com##article.card + div.item
+thrupnies.com##header.hdr:nth-child(2) > a.hbtn.prof-ico:last-child
+www.porngo.com###player + div.underplayer_banner
+xgroovy.com##.ad-iframe-clip
+xgroovy.com##script + div.cookie_warn
+www.inxxx.com##style + a.no-tab
+povjp.com##style + div.fp-ui-close
+th.xhamster.com##div.root-cd15c + div.mobile-7fb8b
+m.tubeon.net##a.superficies + a.player_premium_bar
+adultxhub.com##div.fp-ui + div.shown
+www.momvids.com##div.player + div.more-videos
+www.eporner.com###vidcontent + div.video-description
+hard3r.com##article.card + div.item
+hard3r.com##script + div.ck-bar
+xhwide.com##.player-handy-sponsor__gft
+xhwide.com##li.page-8 + div.sl
+xmilf.com##div.videoplayer + section
+sex3.com##div.video-holder + div.block-info
+japan-whores.com##div.fp-ui + div.shown
+hqsextube.xxx###fltd-inner
+pumpmilf.com##article.card + div.item
+th.spankbang.com##.my-4
+bigassz.com##script + #ck-bar
+kanporno.com##.ftr__menu
+nurxxx.xxx##.menu__list
+thrupnies.com##script + #ck-bar
+japanesematures.com##div.fp-ui + div.shown
+24porn.com##script + div.u-ad-mobile-top-banner
+onlybestporn.com##li.item + li.hm
+onlybestporn.com##div.coockie_text + span.button_link
+onlybestporn.com##.coockie_text
+www.deviants.com##iframe + #cookieNotice
+www.deviants.com###rtaButton + #cookieNotice
+fucknporn.com##.adv-responsive
+www.momvids.com###cookieNotice
+fucknporn.com##li.item + li.hm
+pumpmilf.com##script + #ck-bar
+m.nuvid.com##style + a.player_premium_bar
+vjav.tube##.nopop
+m.winporn.club##a.piece + a.player_premium_bar
+vjav.com##div.footer + div.cookies-policy-block
+w1mp.com##article.card + div.item
+w1mp.com##script + #ck-bar
+www.pornoxo.com##.info-wrap
+wellporn.com##section.item + div.hm
+m.viptube.com##div.thumb + #mobile-middle-2
+www.xozilla.com##div[align*="cen"]
+www.pussyspace.com##span + #gmsva5
+www.eporner.com###movieplayer-box + div
+f1.inporn.vip##.nopop
+www.thumbzilla.com###header + div.yyaeo4
+m.hd21.com##span.mercantile_title + div
+anysex.com##.ad-iframe-clip
+porm.xxx##li.item + li.hm
+abxxx.me##div.jw-icon + a.unlock-full-btn
+abxxx.me##div.videoplayer + div.banner__container
+abxxx.me##.nopop
+xmilf.com##div.jw-reset + div.nopop
+fak.xxx##li.item + li.hm
+xjav.tube##.jw-hardlink-inner
+pornraw.com##section.item + div.hm
+tubehall.com##li.item + li.hm
+qpussy.com##.slot-box
+green.porn##section.item + div.hm
+vjav.tube##div.wrapper + div.partners-wrap
+pornsteak.com##.adv-responsive
+m.drtuber.com##a.th + a.player_premium_bar
+www.freeporn8.com##div + #inp_2e08e
+txxx.me##div.jw-reset + div.nopop
+f1.manysex.vip##.nopop
+f1.manysex.vip##.header__item
+m.proporn.com##a.pivot + a.player_premium_bar
+www.babestube.com##div.player + div.more-videos
+ooxxx.vip##.nopop
+zbporn.com###ui-id-1 + div.block-t
+pornqq.com##.slot-box
+xmilf.com##div.jw-reset + div.jw-title
+abjav.me##a.jw-reset
+abjav.me##div.under-header-slider
+abjav.me##div[data-v-107a0c54]
+
+abxxx.me##div.header__item.header_mobile
+abxxx.me##div[data-v-6dab7034]
+abxxx.me##div[data-v-6dab7034][style]
+
+adultxhub.com##div.top-ad__banner.top-ad__mobile
+
+f1.inporn.vip##div:nth-of-type(1) > iframe
+
+hot-sex-tube.com###ntv
+hot-sex-tube.com##div.vpn-cta-wrap
+hot-sex-tube.com##div[align][style]
+
+hotmovs.tube###yupyqi
+hotmovs.tube##div.header__cookie
+hotmovs.tube##div.jw-title.jw-reset-text
+
+japanesematures.com##div.top-ad__banner.top-ad__mobile
+
+jizzbunker.com##div.mob-aft-plr
+jizzbunker.com##div.tq-slot > iframe
+jizzbunker.com##div.video-desc__stats
+
+m.iceporn.club##div.spot > div > div
+
+m.yourlust.com###headB
+m.yourlust.com###headMA
+
+maturekinkys.com##a.kvs-plogo
+maturekinkys.com##div.kvs-fh-bar
+
+momxl.com##div.kvs-fh-bar
+momxl.com##div.kvs-fh-bar > iframe
+
+ooxxx.vip##div.jw-hardlink-inner
+ooxxx.vip##div.nqcrhrrmkcnhnhqqmm
+ooxxx.vip##section[data-v-d451f38c][style]
+
+porntoplinks.net###sticky-bar
+
+senzuri.tube##div.header__cookie
+senzuri.tube##div:nth-of-type(1) > iframe
+
+thrupnies.com##iframe[srcdoc][style]
+
+upornia.tube##div.cookie-notify
+upornia.tube##div.jw-hardlink-inner
+upornia.tube##div.video__wrapper > section
+upornia.tube##div:nth-of-type(2) > iframe
+
+vxxx.com##div:nth-of-type(1) > iframe
+
+w4nkr.com###ck-bar
+w4nkr.com##div.kvs-fh-bar > iframe
+
+wellporn.com##h4
+
+www.ahxtube.com##ul:nth-of-type(1)
+
+www.deviants.com##a.click-box
+
+www.momvids.com##div[align]
+
+www.pervclips.com##div.top-spot
+
+www.pornlib.com##div.sspots.middle_mobile_adv > div.container
+
+www.pornodot.net##ul:nth-of-type(1)
+
+
+
+www.pornoxo3.com##div.tilebar-line2
+
+www.pussyspace.com###fSnXV231cc02
+www.pussyspace.com###xilbq60d3a
+
+www.theyarehuge.com###gc-fab
+www.theyarehuge.com##span.blink_me.slogan-wrapper
+
+www.topxxxhd.com##ul:nth-of-type(1)
+
+www.tube8.com##div.cookie_consent_content
+
+www.xozilla.com##div.banner-top > div
+www.xozilla.com##div[align][data-original-text][data-translated]
+
+xhwide.com##div.d2b73a6f._38175195
+
+xmilf.com##div.cookies-notify
+xmilf.com##div:nth-of-type(1) > iframe
+
+xxxdan.com##div.mob-aft-plr
+xxxdan.com##div.tq-slot > iframe
+
+! 2 ธ.ค. 2569 https://xmilf.com
+xmilf.com##.direct-abnner--full.direct-abnner
+
+! 2 ธ.ค. 2569 https://f1.manysex.vip
+f1.manysex.vip##article > section > div > div
+f1.manysex.vip##.suggestion-wrapper .headline
+f1.manysex.vip##.video__wrapper > section
+
+! 5 ธ.ค. 2569 https://m.drtuber.com
+m.drtuber.com##.vpage_premium_bar > [href^="https://www.drtuber.com/linkout/premium/"]
+
+! 5 ธ.ค. 2569 https://www.hdtube.porn
+www.hdtube.porn##.top.banners--mobile > .banners__list
+
+! 5 ธ.ค. 2569 https://xmilf.com
+xmilf.com##a.header__category:nth-of-type(1)
+
+! 5 ธ.ค. 2569 https://www.pornoxo3.com
+www.pornoxo3.com##.js-quiet.content-block
+
+! 5 ธ.ค. 2569 https://hardporno.tube
+hardporno.tube##.u-ad-mobile-top-banner
+
+! 5 ธ.ค. 2569 https://www.xvideos.com
+
+! 5 ธ.ค. 2569 https://www.xozilla.com
+www.xozilla.com##.container > .content
+www.xozilla.com##.info-buttons
+
+! 5 ธ.ค. 2569 https://www.katestube.com
+www.katestube.com##.player-info
+
+! 5 ธ.ค. 2569 https://www.sex.com
+www.sex.com##.md\:hidden.w-\[300px\].h-\[100px\].mt-4.mx-auto
+www.sex.com##.hover\:drop-shadow-custom.transition-all.overflow-hidden.relative.group.livecam-card
+
+! 6 ธ.ค. 2569 https://niceporn.xxx
+niceporn.xxx##.coockie_text
+niceporn.xxx##.button_link.accept_cockie
+
+! 6 ธ.ค. 2569 https://www.eporner.com
+www.eporner.com##.video-info-tags
+
+! 6 ธ.ค. 2569 https://japflaps.com
+japflaps.com##.ck-bar
+
+! 6 ธ.ค. 2569 https://th.xhamster.com
+th.xhamster.com##.Fk-Iua--top.Fk-Iua
+
+! 6 ธ.ค. 2569 https://yespornfree.com
+yespornfree.com##.full-bns-block
+
+! 6 ธ.ค. 2569 https://xxxdan.com
+xxxdan.com##.mob-bfr-plr > .mob-bfr-plr > div
+
+! 6 ธ.ค. 2569 https://fucknporn.com
+fucknporn.com##.coockie_text
+fucknporn.com##.button_link.accept_cockie
+
+! 6 ธ.ค. 2569 https://abjav.me
+abjav.me##.left > .banner__container
+
+! 6 ธ.ค. 2569 https://bestpornclip.com
+bestpornclip.com##.vid-bvs-placer
+
+! 6 ธ.ค. 2569 https://xxxvogue.net
+xxxvogue.net##div.player-section__ad-w:nth-of-type(1)
+
+! 6 ธ.ค. 2569 https://hqsextube.xxx
+||hqsextube.xxx/tmp/$subdocument
+
+! 6 ธ.ค. 2569 https://www.pornhat.com
+www.pornhat.com##.cookiesBanner
+
+! 6 ธ.ค. 2569 https://xhwide.com
+xhwide.com##.video-type-video > aside
+
+! 6 ธ.ค. 2569 https://m.tubeon.net
+m.tubeon.net##div.section > .container
+
+! 6 ธ.ค. 2569 https://www.inxxx.com
+www.inxxx.com##div.fh-item > [href]
+
+! 6 ธ.ค. 2569 https://www.pornhat.one
+www.pornhat.one##.wrapper-cookies
+www.pornhat.one##.cookiesBanner
+
+! 7 ธ.ค. 2569 https://teenxy.com
+teenxy.com##.coockie_warning
+
+! 7 ธ.ค. 2569 https://senzuri.tube
+senzuri.tube##.nopop.jw-channel.jw-reset
+
+! 7 ธ.ค. 2569 https://mylust.com
+mylust.com##.cookie_warn_inner
+
+! 7 ธ.ค. 2569 https://xhsocial.com
+xhsocial.com##.Fk-Iua--top.Fk-Iua
+xhsocial.com##.player-handy-sponsor__gft.Fk-Iuasp-l-tab
+xhsocial.com##.subscribe-block__container.container-4b0a0
+
+! 7 ธ.ค. 2569 https://www.pornid.xxx
+||www.pornid.xxx/sosol/$subdocument
+
+! 7 ธ.ค. 2569 https://f1.01tube.vip
+f1.01tube.vip##section:nth-of-type(1)
+
+! 7 ธ.ค. 2569 https://xxxdan.com
+xxxdan.com##.gallery.panel-default.panel
+
+! 7 ธ.ค. 2569 https://povjp.com
+povjp.com##.top-ad__mobile.top-ad__banner
+povjp.com##.main-container > .main-cams-wrap > .main-cams > div
+
+! 7 ธ.ค. 2569 https://m.yeptube.club
+m.yeptube.club##.livecams_main.container
+
+! 7 ธ.ค. 2569 https://pornl.com
+pornl.com##section:nth-of-type(1)
+
+! 8 ธ.ค. 2569 https://beeg.com
+beeg.com##.lg\:tw-mx-5.sm\:tw-mx-3.mobile-only\:\[\@media\(min-aspect-ratio\:1\/1\)\]\:sm\:tw-mx-3.mobile-only\:\[\@media\(min-aspect-ratio\:1\/1\)\]\:tw-mx-2.tw-mr-2.tw--ml-1.tw-mb-1.tw-flex
+
+! 8 ธ.ค. 2569 https://txxx.me
+txxx.me##.vmssvvwvgwq
+
+! 8 ธ.ค. 2569 https://xhsocial.com
+xhsocial.com##.cb72144b
+xhsocial.com##.nQ-XlV--top.nQ-XlV
+xhsocial.com##.player-handy-sponsor__gft.nQ-XlVsp-l-tab > span
+
+! 8 ธ.ค. 2569 https://japan-whores.com
+japan-whores.com##.tools_content > center
+
+! 8 ธ.ค. 2569 https://m.drtuber.desi
+
+! 9 ธ.ค. 2569 https://m.winporn.net
+m.winporn.net##.adv-scrollable-inner
+m.winporn.net###mobile-middle-1
+
+! 9 ธ.ค. 2569 https://m.tubeon.net
+m.tubeon.net##.adv-scrollable-inner
+
+! 9 ธ.ค. 2569 https://hdsex.org
+hdsex.org##.second-navigation
+
+! 10 ธ.ค. 2569 https://www.pornoxo3.com
+www.pornoxo3.com##.tilebar-margin.tilebar-line
+www.pornoxo3.com##.s8811a9614d
+
+! 10 ธ.ค. 2569 https://vxxx.com
+vxxx.com##.msxpuppftxmumussff
