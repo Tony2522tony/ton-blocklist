@@ -2,9 +2,99 @@
 ! Description: web ads block
 ! Homepage: https://github.com/Tony2522tony/ton-blocklist
 ! Expires: 1 days
-! Version: 0.1
+! Version: 0.2
 !
 
+
+www.veryfreeporn.com###player + div.underplayer_banner
+pornmovies.best##div.bikoh-sort + div
+www.pornoxo3.com##script + #js-chat-bubble
+f1.inporn.vip##div.direct-abnner + h4
+f1.inporn.vip##div.partners-wrap + div.wrapper
+w4nkr.com##.fq-adok-native
+w4nkr.com##article.card + div.item
+w4nkr.com##div.vp-i + section.sec
+www.3movs.com##div.p-ig + div.spot-after-header
+11 ธ.ค. 2569 https://javgg.net
+javgg.net##.home_iframead
+
+! 12 ธ.ค. 2569 https://indoporn.pro
+indoporn.pro##.mobile.brka
+
+! 12 ธ.ค. 2569 https://uhdsexmovs.com
+uhdsexmovs.com##div.br:nth-of-type(1)
+
+! 13 ธ.ค. 2569 https://www.777pornotube.com
+www.777pornotube.com##ul.ad:nth-of-type(1)
+
+! 13 ธ.ค. 2569 https://www.pornoxo.com
+www.pornoxo.com##a.hide-in-player-fullscreen > div
+www.pornoxo.com##.hide-in-player-fullscreen.chat-bubble
+
+! 14 ธ.ค. 2569 https://xhwide.com
+xhwide.com##.containerLink-aa751.primary-0e3a7.root-4747b
+xhwide.com##.promoMessagesWrapper._8b1a8a48
+
+! 14 ธ.ค. 2569 https://th.faphouse4.com
+th.faphouse4.com##.fh-bottom-sticky-banner--mobile.fh-bottom-sticky-banner
+
+! 14 ธ.ค. 2569 https://xhwide.com
+xhwide.com##.zoP-TF--top.zoP-TF
+
+! 15 ธ.ค. 2569 https://xnxxxxx.pro
+xnxxxxx.pro##div.brkas-container:nth-of-type(1)
+
+! 15 ธ.ค. 2569 https://japan-porn.net
+japan-porn.net##div.brkas-container:nth-of-type(1)
+
+! 15 ธ.ค. 2569 https://1sextube.com
+1sextube.com##.m-spott
+
+! 15 ธ.ค. 2569 https://vjav.tube
+vjav.tube##.sphagaahshsgsgpphh
+
+! 15 ธ.ค. 2569 https://sextubevista.com
+sextubevista.com##.m-spott
+
+! 15 ธ.ค. 2569 https://indianxxxvideos.link
+indianxxxvideos.link##div.mob-ad:nth-of-type(1)
+
+! 16 ธ.ค. 2569 https://hdnubilessex.com
+hdnubilessex.com##div.bn-place:nth-of-type(1)
+
+! 16 ธ.ค. 2569 https://xxxnakedporn.com
+xxxnakedporn.com##.xmobile.xbnRow > iframe
+
+! 16 ธ.ค. 2569 https://xhwide.com
+xhwide.com##.video-page__layout-ad.VR-uaQPbanner-container > .VR-uaQPbanner-container
+xhwide.com##.VR-uaQP--top.VR-uaQP
+xhwide.com##.isOneLineThumbTitle-80820.isExp142-80820.container-80820
+xhwide.com##.actions-219dc
+
+! 16 ธ.ค. 2569 https://indoporn.pro
+
+! 16 ธ.ค. 2569 https://indoporn.pro
+indoporn.pro##.full-brkas-container
+
+! 16 ธ.ค. 2569 https://pornonvidz.com
+pornonvidz.com##div.br:nth-of-type(1)
+
+! 16 ธ.ค. 2569 https://www.veryfreeporn.com
+www.veryfreeporn.com##.container > .center-spot
+www.veryfreeporn.com##.container > .spot_title.video-side__adv_title
+
+! 16 ธ.ค. 2569 https://www.pornpapa.com
+www.pornpapa.com##.container > .center-spot
+www.pornpapa.com##.container > .spot_title.video-side__adv_title
+
+! 17 ธ.ค. 2569 https://www.pornoxo3.com
+www.pornoxo3.com##a.hide-in-player-fullscreen > div
+
+! 17 ธ.ค. 2569 https://abjav.me
+abjav.me##.header_mobile.header__item
+
+! 17 ธ.ค. 2569 https://xxx8.me
+xxx8.me##div.thumb:nth-of-type(18)
 vjav.com##.nopop
 f1.01tube.vip##.nopop
 ##a.sever + a.player_premium_bar
