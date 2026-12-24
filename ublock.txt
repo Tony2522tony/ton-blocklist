@@ -2,10 +2,257 @@
 ! Description: web ads block
 ! Homepage: https://github.com/Tony2522tony/ton-blocklist
 ! Expires: 1 days
-! Version: 0.2
+! Version: 0.3
 !
 
 
+pornsteak.com##div.adv-responsive
+www.momvids.com###cookieNotice
+xmilf.com##.cookies-notify
+xmilf.com##div.videoplayer + section
+xmilf.com##.jw-hardlink-inner
+xmilf.com##.nopop
+
+
+
+
+
+txxx.me##div + div.ihyymitmitx
+boobse.com##div.video-title + div.underplayer
+boobse.com##div + div.utcnvnnhmcuvuvtthh
+pornsteak.com##div.coockie_text + span.button_link
+pornsteak.com##.coockie_text
+txxx.com##div + div.imbboiroera
+niceporn.xxx##p[data-translated*="1"]
+niceporn.xxx##div.coockie_text + span.button_link
+niceporn.xxx##li.item + li.mt
+wellporn.com##script + div.brd
+www.theyarehuge.com##.blink_me
+www.theyarehuge.com##div.list-members-separator + div.fap-wrapper
+www.theyarehuge.com##.tb-line2
+www.theyarehuge.com###gc-fab
+onlybestporn.com##div.coockie_text + span.button_link
+onlybestporn.com##p[data-translated*="1"]
+onlybestporn.com##li.item + li.adv-responsive
+wellporn.com##section.item + div.mt
+txxx.me##div + div.imbboiroera
+
+boobse.com##div.__bai-popup__close + div.__bai-elements
+boobse.com##div.videoplayer-container + div.__bai-overlay
+
+
+! 9 พ.ย. 2569 https://adultxhub.com
+||adultxhub.com/contents2/vmqyrihlqams/player/Frame%202087325823.jpg$image
+adultxhub.com##div.fp-ui + div.shown
+
+! 9 พ.ย. 2569 https://www.sunporno.com
+www.sunporno.com##.above-player-button.no-tab.upd-source.player-cams-button > div
+
+vjav.com##.jw-channel
+
+
+{
+"timeStamp": 1798135165026,
+"version": "1.78.2",
+"userSettings": {
+"externalLists": "https://curbengh.github.io/malware-filter/urlhaus-filter-agh-online.txt\nhttps://curbengh.github.io/phishing-filter/phishing-filter.txt\nhttps://raw.githubusercontent.com/BareBrowser/bare-browser/main/filters/BareFilter.txt\nhttps://raw.githubusercontent.com/Tony2522tony/ton-blocklist/refs/heads/main/block_wab_AV2.txt\nhttps://raw.githubusercontent.com/Tony2522tony/ton-blocklist/refs/heads/main/ublock.txt",
+"importedLists": [
+"https://curbengh.github.io/malware-filter/urlhaus-filter-agh-online.txt",
+"https://curbengh.github.io/phishing-filter/phishing-filter.txt",
+"https://raw.githubusercontent.com/BareBrowser/bare-browser/main/filters/BareFilter.txt",
+"https://raw.githubusercontent.com/Tony2522tony/ton-blocklist/refs/heads/main/block_wab_AV2.txt",
+"https://raw.githubusercontent.com/Tony2522tony/ton-blocklist/refs/heads/main/ublock.txt"
+]
+},
+"selectedFilterLists": [
+"ublock-filters",
+"ublock-badware",
+"ublock-privacy",
+"ublock-quick-fixes",
+"ublock-unbreak",
+"adguard-generic",
+"adguard-mobile",
+"easyprivacy",
+"urlhaus-1",
+"curben-phishing",
+"plowe-0",
+"ublock-cookies-easylist",
+"easylist-chat",
+"easylist-newsletters",
+"easylist-notifications",
+"easylist-annoyances",
+"ublock-annoyances",
+"THA-0",
+"https://raw.githubusercontent.com/Tony2522tony/ton-blocklist/refs/heads/main/ublock.txt",
+"https://raw.githubusercontent.com/Tony2522tony/ton-blocklist/refs/heads/main/block_wab_AV2.txt",
+"https://raw.githubusercontent.com/BareBrowser/bare-browser/main/filters/BareFilter.txt"
+],
+"hiddenSettings": {
+"popupPanelOrientation": "portrait",
+"selfieDelayInSeconds": 10
+},
+"whitelist": [
+"app.pbapi.xyz",
+"chrome-extension-scheme",
+"moz-extension-scheme"
+],
+"dynamicFilteringString": "behind-the-scene * * noop\nbehind-the-scene * inline-script noop\nbehind-the-scene * 1p-script noop\nbehind-the-scene * 3p-script noop\nbehind-the-scene * 3p-frame noop\nbehind-the-scene * image noop\nbehind-the-scene * 3p noop",
+"urlFilteringString": "",
+"hostnameSwitchesString": "no-large-media: behind-the-scene false",
+"userFilters": [
+"###tuPanel + #tuBtn",
+"##div[data-role*=\"sticky-promo-container\"]",
+"##div[data-role*=\"auto-generated-banner-con\"]",
+"###btm-lmg-ad",
+"",
+"privatehomeclips.com##.nopop",
+"ok##div.age-popup + div.cookiesBanner",
+"",
+"",
+"",
+"",
+"",
+"petite.one##main.qee + aside.ckdincl",
+"desivids.pro##div.mob-ad",
+"1sextube.com##div.m-spot + div.ad",
+"tezfiles.com##div._root_q9kvn_549 + div.desktop",
+"",
+"th.faphouse.com###cw-controls > div",
+"www.pornodot.net##div.katpagination + ul.katad",
+"xhwide.com##.mobile-7fb8b",
+"slutanal.com###vid-ads > ul",
+"txxx.me##div + div.ihyymitmitx",
+"f1.inporn.vip##div.prev-button + div.container",
+"f1.inporn.vip##div.header__container + div.tops",
+"www.pornsos.com###th3 + #th4",
+"privatesextube.com##div.center-place + div.bns-place-ob",
+"xhfanclub.com##.item-container",
+"xhfanclub.com##.sub-button",
+"xhfanclub.com##.mobile-7fb8b",
+"xhfanclub.com##.XijS-ChO",
+"intimatetubeporn.com##div.center-place + div.bns-place-ob",
+"favepornvids.com##div.flt_main + div.flt_main",
+"favepornvids.com##div.flt_player_bl + div.flt_video_hors",
+"ok.xxx##div.age-popup + div.cookiesBanner",
+"www.hdtube.porn##script + div.shown",
+"xhsocial.com##div[data-opt-hydration*=\"video-info-subscription\"]",
+"xhsocial.com##div.fnPM-HPMfGunder-player-banner-wrapper + div",
+"xhsocial.com##.fnPM-HPMfG",
+"abjav.com##div.no-bg + div.banner__container",
+"abjav.com##div.jw-reset-text + div.jw-reset-text",
+"videosection.com##.second-navigation",
+"sexocean.net##.advertisement__items_wrapper",
+"sexocean.net##.advertisement__item_holder",
+"teensyoung.com##main.yzo + div.bocy",
+"||mvpafg.link^",
+"hog.tv##div.content__top + div.info",
+"##.px-stick-in",
+"",
+"hdsex.org##link + div.cookies-modal",
+"anysex.com##.item-cs",
+"hornycase.com###vid-ads > ul",
+"whitefreetube.com##div.flt_player_bl + div.flt_video_hors",
+"www.topxxxhd.com##ul.ad",
+"clearporntube.com##.bn-place",
+"xmilf.com##.header__item",
+"www.videojav.com##script + div.spot_title",
+"www.videojav.com##div.spot_title + div.center-spot",
+"desiporn.link##div.mob-ad",
+"8kpornvids.com##div.full-block + div.full-bns-block",
+"www.1pornhd.com##.px-stick-in",
+"www.tube1xxx.com##script + div.px-stick",
+"www.tube1xxx.com##div.left-box + div.video-right",
+"",
+"inporn.com##.nopop",
+"www.pornoxo.com##style + div.hide-in-player-fullscreenu",
+"porn18.xxx##div.movie + div.adv-gall",
+"pronvidio.site##.mo-hvbar-vid-inn",
+"www.ep89.com##.px-stick-in",
+"hotmovs.tube##.mdrbboororddk",
+"www.topxxxhd.com##div.pagination + ul.ad",
+"vspornmovs.com##div.flt_player_bl + div.flt_video_hors",
+"sexhqvids.com##div.center-place + div.bns-place-ob",
+"young-xxx.net##div + div.svzgazol",
+"teensyoung.com##aside.bocy + div.j1p",
+"stepmom69.onl##div.bikoh-sort + div",
+"xxx-asian.best##div.bikoh-sort + div",
+"chinesevids.cyou##div.title-sort-row + div",
+"m.tubeon.com##div.adv-wide",
+"",
+"! 18 ธ.ค. 2569 https://chinesevids.cyou",
+"chinesevids.cyou##.mo-hvbar-vid-inn",
+"",
+"! 18 ธ.ค. 2569 https://xnxx.land",
+"xnxx.land##.avbar-col-top.avbar-col",
+"",
+"! 18 ธ.ค. 2569 https://sexdots.com",
+"sexdots.com##.breadcrumbs",
+"",
+"! 18 ธ.ค. 2569 https://indoporn.pro",
+"indoporn.pro##div.brkas-container:nth-of-type(1)",
+"",
+"! 18 ธ.ค. 2569 https://xxx-18-free.com",
+"xxx-18-free.com##.part_ar",
+"xxx-18-free.com##.ccs-fast-slider__frame",
+"",
+"! 18 ธ.ค. 2569 https://tube-18.com",
+"tube-18.com##.part_ar",
+"",
+"! 18 ธ.ค. 2569 https://girls-x-movies.com",
+"girls-x-movies.com##.part_ar",
+"",
+"! 18 ธ.ค. 2569 https://indo-xxx.com",
+"indo-xxx.com##div.brkas-container:nth-of-type(1)",
+"",
+"! 18 ธ.ค. 2569 https://abxxx.me",
+"abxxx.me##.download.raiting-button",
+"",
+"! 19 ธ.ค. 2569 https://vjav.tube",
+"vjav.tube##.video-page__wrapper > section",
+"",
+"! 19 ธ.ค. 2569 https://xxxpornotuber.com",
+"xxxpornotuber.com##.m-spott",
+"",
+"! 19 ธ.ค. 2569 https://asianfiles.live",
+"asianfiles.live##.mo-hvbar-vid-inn",
+"",
+"! 20 ธ.ค. 2569 https://www.pornoxo.com",
+"www.pornoxo.com##div.hide-in-player-fullscreen:nth-of-type(4)",
+"",
+"! 20 ธ.ค. 2569 https://porntop.com",
+"porntop.com##.video-header",
+"",
+"! 20 ธ.ค. 2569 https://playpornwatch.com",
+"playpornwatch.com##.full-bns-block",
+"",
+"! 20 ธ.ค. 2569 https://www.eporner.com",
+"www.eporner.com###admobiletopinside",
+"",
+"! 20 ธ.ค. 2569 https://www.porncake.com",
+"www.porncake.com##.underplayer_banner",
+"www.porncake.com##.center-spot > .center-spot",
+"",
+"! Dec 20, 2026 https://365pornmovs.net",
+"365pornmovs.net##.bns-place-pl.bns-place-ob",
+"",
+"! Dec 24, 2026 https://xhfanclub.com",
+"xhfanclub.com##.player-handy-sponsor__gft.XijS-ChOsp-l-tab",
+"",
+"! Dec 24, 2026 https://videosection.com",
+"",
+"! Dec 24, 2026 https://f1.inporn.vip",
+"f1.inporn.vip##.video-info__items",
+"",
+"! Dec 24, 2026 https://th.xhamster.com",
+"th.xhamster.com##.layoutPage > aside",
+"",
+"! Dec 24, 2026 https://jizzbunker.com",
+"jizzbunker.com##div.rzx1:nth-of-type(2)"
+]
+}
+
+! Dec 25, 2026 https://desiporn.link
+desiporn.link##.video-aside
 www.veryfreeporn.com###player + div.underplayer_banner
 pornmovies.best##div.bikoh-sort + div
 www.pornoxo3.com##script + #js-chat-bubble
