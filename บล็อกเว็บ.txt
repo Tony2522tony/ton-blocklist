@@ -5,75 +5,145 @@
 ! Version: 1.0
 !
 
-||nothdolen.pro^
-||creative.rmhfrtnd.com^
-||travellermania.com^$all
-||advnet.xyz^
-||popads.net^
-||popcash.net^
-||exoclick.com^
-||trafficjunky.net^
-||juicyads.com^
-||hilltopads.net^
-||adsterra.com^
-||fastblogzone.my^$popup
+###tuPanel + #tuBtn
+##div[data-role*="sticky-promo-container"]
+##div[data-role*="auto-generated-banner-con"]
+###btm-lmg-ad
+privatehomeclips.com##.nopop
+ok##div.age-popup + div.cookiesBanner
+petite.one##main.qee + aside.ckdincl
+desivids.pro##div.mob-ad
+1sextube.com##div.m-spot + div.ad
+tezfiles.com##div._root_q9kvn_549 + div.desktop
 
-||sexygame666r.com^
-||lockdown168q.com^
-||1688sagame4.com^
-||vip168sa12.com^
-||lotto432ab.com^
-||panama8888c.cc^
-||good288.fun^
-||abm96.com^
-||kamo99.com^
-||kiki49.com^
-||mab96.com^
-||eps789.pro^
-||max-56t.com^
-||heng-36b.com^
-||bj88thb.com^
-||xn--365-1kl1e3c8a5a9q.net^
-||ufabet168.partners^
-||lgbtnewsnow.org^
-||pgw44.net^
-||chokbet.win^
-||fastcdn888.xyz^
-||sv1.fastcdn888.xyz^
-||sv1.cdnbm168.xyz^
-||ufazeed1.com^
-||ufazeed18.com^
-||huaylike7.com^
-||neonewsspace.my^
-||cmonbae.com^
-||acquaintjokinglyscoring.com^
-||commodeoverfeedstifling.com^
-||creative.rmhfrtnd.com^
-||a.adtng.com^
-||th.trip.com^
-||rb289.online^
-||app.betflik-4uu.com^
-||tiz66.me^
-||pgk44b.org^
-||pgw44.net^
-||pgk44b.org^
-||vip168sa^
-||ufanance^
-||cutt.ly^
-||rebrand.ly^
-||rb289.online^
-||rb289^
-||adsxtits.com^
-||adtng.com^
-||debet.win^
-||atc96aff.com^
-||vbeeo.com^
-||apush1.pages.dev^
+th.faphouse.com###cw-controls > div
+www.pornodot.net##div.katpagination + ul.katad
+xhwide.com##.mobile-7fb8b
+slutanal.com###vid-ads > ul
+txxx.me##div + div.ihyymitmitx
+f1.inporn.vip##div.prev-button + div.container
+f1.inporn.vip##div.header__container + div.tops
+www.pornsos.com###th3 + #th4
+privatesextube.com##div.center-place + div.bns-place-ob
+xhfanclub.com##.item-container
+xhfanclub.com##.sub-button
+xhfanclub.com##.mobile-7fb8b
+xhfanclub.com##.XijS-ChO
+intimatetubeporn.com##div.center-place + div.bns-place-ob
+favepornvids.com##div.flt_main + div.flt_main
+favepornvids.com##div.flt_player_bl + div.flt_video_hors
+ok.xxx##div.age-popup + div.cookiesBanner
+www.hdtube.porn##script + div.shown
+xhsocial.com##div[data-opt-hydration*="video-info-subscription"]
+xhsocial.com##div.fnPM-HPMfGunder-player-banner-wrapper + div
+xhsocial.com##.fnPM-HPMfG
+abjav.com##div.no-bg + div.banner__container
+abjav.com##div.jw-reset-text + div.jw-reset-text
+videosection.com##.second-navigation
+sexocean.net##.advertisement__items_wrapper
+sexocean.net##.advertisement__item_holder
+teensyoung.com##main.yzo + div.bocy
+||mvpafg.link^
+hog.tv##div.content__top + div.info
+##.px-stick-in
 
-||adtng.com^
-||boannred.com^
-||gggpppht.com^
-||bartcons.com^
-||stripchat.com^$popup
-||doppiocdn.org^$popup
-||doppiocdn.com^$popup
+hdsex.org##link + div.cookies-modal
+anysex.com##.item-cs
+hornycase.com###vid-ads > ul
+whitefreetube.com##div.flt_player_bl + div.flt_video_hors
+www.topxxxhd.com##ul.ad
+clearporntube.com##.bn-place
+xmilf.com##.header__item
+www.videojav.com##script + div.spot_title
+www.videojav.com##div.spot_title + div.center-spot
+desiporn.link##div.mob-ad
+8kpornvids.com##div.full-block + div.full-bns-block
+www.1pornhd.com##.px-stick-in
+www.tube1xxx.com##script + div.px-stick
+www.tube1xxx.com##div.left-box + div.video-right
+
+inporn.com##.nopop
+www.pornoxo.com##style + div.hide-in-player-fullscreenu
+porn18.xxx##div.movie + div.adv-gall
+pronvidio.site##.mo-hvbar-vid-inn
+www.ep89.com##.px-stick-in
+hotmovs.tube##.mdrbboororddk
+www.topxxxhd.com##div.pagination + ul.ad
+vspornmovs.com##div.flt_player_bl + div.flt_video_hors
+sexhqvids.com##div.center-place + div.bns-place-ob
+young-xxx.net##div + div.svzgazol
+teensyoung.com##aside.bocy + div.j1p
+stepmom69.onl##div.bikoh-sort + div
+xxx-asian.best##div.bikoh-sort + div
+chinesevids.cyou##div.title-sort-row + div
+m.tubeon.com##div.adv-wide
+
+! 18 ธ.ค. 2569 https://chinesevids.cyou
+chinesevids.cyou##.mo-hvbar-vid-inn
+
+! 18 ธ.ค. 2569 https://xnxx.land
+xnxx.land##.avbar-col-top.avbar-col
+
+! 18 ธ.ค. 2569 https://sexdots.com
+sexdots.com##.breadcrumbs
+
+! 18 ธ.ค. 2569 https://indoporn.pro
+indoporn.pro##div.brkas-container:nth-of-type(1)
+
+! 18 ธ.ค. 2569 https://xxx-18-free.com
+xxx-18-free.com##.part_ar
+xxx-18-free.com##.ccs-fast-slider__frame
+
+! 18 ธ.ค. 2569 https://tube-18.com
+tube-18.com##.part_ar
+
+! 18 ธ.ค. 2569 https://girls-x-movies.com
+girls-x-movies.com##.part_ar
+
+! 18 ธ.ค. 2569 https://indo-xxx.com
+indo-xxx.com##div.brkas-container:nth-of-type(1)
+
+! 18 ธ.ค. 2569 https://abxxx.me
+abxxx.me##.download.raiting-button
+
+! 19 ธ.ค. 2569 https://vjav.tube
+vjav.tube##.video-page__wrapper > section
+
+! 19 ธ.ค. 2569 https://xxxpornotuber.com
+xxxpornotuber.com##.m-spott
+
+! 19 ธ.ค. 2569 https://asianfiles.live
+asianfiles.live##.mo-hvbar-vid-inn
+
+! 20 ธ.ค. 2569 https://www.pornoxo.com
+www.pornoxo.com##div.hide-in-player-fullscreen:nth-of-type(4)
+
+! 20 ธ.ค. 2569 https://porntop.com
+porntop.com##.video-header
+
+! 20 ธ.ค. 2569 https://playpornwatch.com
+playpornwatch.com##.full-bns-block
+
+! 20 ธ.ค. 2569 https://www.eporner.com
+www.eporner.com###admobiletopinside
+
+! 20 ธ.ค. 2569 https://www.porncake.com
+www.porncake.com##.underplayer_banner
+www.porncake.com##.center-spot > .center-spot
+
+! Dec 20, 2026 https://365pornmovs.net
+365pornmovs.net##.bns-place-pl.bns-place-ob
+
+! Dec 24, 2026 https://xhfanclub.com
+xhfanclub.com##.player-handy-sponsor__gft.XijS-ChOsp-l-tab
+
+! Dec 24, 2026 https://videosection.com
+
+! Dec 24, 2026 https://f1.inporn.vip
+f1.inporn.vip##.video-info__items
+
+! Dec 24, 2026 https://th.xhamster.com
+th.xhamster.com##.layoutPage > aside
+
+! Dec 24, 2026 https://jizzbunker.com
+jizzbunker.com##div.rzx1:nth-of-type(2)
