@@ -2,10 +2,89 @@
 ! Description: web ads block
 ! Homepage: https://github.com/Tony2522tony/ton-blocklist
 ! Expires: 1 days
-! Version: 0.3
+! Version: 0.4.0
 !
 
+www.drtuber.desi##span.drt-ad-title + span.binded
+www.xxxporn.su##style + #btm-lmg-ad
+xhsocial.com##li.page-8 + div.sl
+porntop.com##.nopop
+porntop.com##.XunD6
+www.pornsos.com###bottomhead + #topblock_iframe
+fuxxx.com##div.jw-reset-text + div.jw-reset-text
+www.pornsos.com##.pbox
+xbabe.com##div + div.h100
+xbabe.com##div.tabs + div
+www.pornsos.com###th3 + #th4
+xhsocial.com##.promoMessagePinned._2fc497fc
+m.nuvid.tv##style + a.player_premium_bar
+teensex.wiki##link + div.ccs-a-zoom
+teensex.wiki##button.ccs-fast-slider__close + div.ccs-fast-slider__frame
+www.hdtube.porn##script + div.shown
+xv-sex.com##link + div.ccs-a-up
+! Dec 27, 2026 https://www.hdtube.porn
+www.hdtube.porn##.top.banners--mobile > .banners__list
+www.hdtube.porn##.cs-link
 
+! Dec 27, 2026 https://xv-sex.com
+xv-sex.com##.part_ar
+xv-sex.com##.on-player-box
+
+! Dec 27, 2026 https://www.x-videos.su
+||www.x-videos.su/myvids/bnshow2.php$subdocument
+
+! Dec 27, 2026 https://iteens.tv
+iteens.tv##.on-player-box
+iteens.tv##.responsive-overlay
+
+! Dec 27, 2026 https://www.thaiware.com
+
+! Dec 27, 2026 https://www.thaiware.com
+www.thaiware.com##.t-container > div.item
+
+! Dec 27, 2026 https://xhsocial.com
+xhsocial.com##.video-type-video > aside
+xhsocial.com###video_info_container > div > div
+xhsocial.com##.page-1.KJq-zfE.sl.KJq-zfE--middle.container-dd282
+
+! Dec 28, 2026 https://www.freesexvideos.su
+www.freesexvideos.su###btm-lmg-ad
+
+! Dec 29, 2026 https://porntop.com
+porntop.com##.video-header
+
+! Dec 29, 2026 https://www.xxxfiles.com
+www.xxxfiles.com##.container > .center-spot
+www.xxxfiles.com##.container > .spot_title.video-side__adv_title
+
+! Dec 29, 2026 https://www.xporn.su
+||www.xporn.su/myvids/bnshow2.php$subdocument
+www.xporn.su###plbanexobig
+
+! Dec 29, 2026 https://abxxx.com
+abxxx.com##.left > .banner__container
+
+! Dec 29, 2026 https://young18.net
+young18.net##.zavi.meri2
+
+! Dec 29, 2026 https://xhsocial.com
+xhsocial.com##.player-handy-sponsor.layout-video-player__order
+
+! Dec 30, 2026 https://www.tube8.com
+www.tube8.com##.channel-infoWrapper
+www.tube8.com###paidSites > li
+
+! Dec 30, 2026 https://xvideos2.fun
+xvideos2.fun##div.mob-ad:nth-of-type(1)
+
+! Dec 30, 2026 https://txxx.me
+
+! Dec 30, 2026 https://txxx.me
+txxx.me##.sugggestio > .iitlmttxtxiiii
+
+! Dec 31, 2026 https://m.drtuber.desi
+m.drtuber.desi###spot_top_livecams > .scrollable > .loader-ajax
+!=============!
 pornsteak.com##div.adv-responsive
 www.momvids.com###cookieNotice
 xmilf.com##.cookies-notify
