@@ -2,9 +2,37 @@
 ! Description: web ads block
 ! Homepage: https://github.com/Tony2522tony/ton-blocklist
 ! Expires: 1 days
-! Version: 0.4.0
+! Version: 1.0.1
 !
 
+||th.stripchat.com^all
+||allurerush.com/en^$popup,popunder
+
+
+porm.xxx##li.item + li.hm
+www.porntry.com###player + div.underplayer_banner
+allurerush.com##.flt_video_hors
+www.sopornvideos.com##div.cat + #ins
+! Dec 31, 2026 https://jizzbunker.com
+jizzbunker.com##.video-layout__main > .mob-bfr-plr
+jizzbunker.com##div.rzx1:nth-of-type(2)
+
+! Dec 31, 2026 https://cnstreamtube.com
+cnstreamtube.com##.hvbars-row
+
+! Dec 31, 2026 https://hotdesifuck.pro
+hotdesifuck.pro##div.mob-ad:nth-of-type(1)
+
+! Dec 31, 2026 https://redtubehd.su
+||redtubehd.su/myvids/bnshow2.php$subdocument
+redtubehd.su###btm-lmg-ad
+
+! Jan 1, 2027 https://hdporntube.xxx
+hdporntube.xxx##[href="https://hdporntube.xxx/go/fap-models"]
+hdporntube.xxx##.video-link
+
+! Jan 2, 2027 https://hdxnxxfree.com
+hdxnxxfree.com##.bns-place-pl.bns-place-ob
 www.drtuber.desi##span.drt-ad-title + span.binded
 www.xxxporn.su##style + #btm-lmg-ad
 xhsocial.com##li.page-8 + div.sl
